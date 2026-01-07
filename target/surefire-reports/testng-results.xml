@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-07T17:04:37 IST" name="Suite" finished-at="2026-01-07T17:04:59 IST" duration-ms="22149">
+    <groups>
+    </groups>
+    <test started-at="2026-01-07T17:04:37 IST" name="Amazon" finished-at="2026-01-07T17:04:59 IST" duration-ms="22149">
+      <class name="Pages.EbaySearch">
+        <test-method is-config="true" signature="startsUp()[pri:0, instance:Pages.EbaySearch@4e91d63f]" started-at="2026-01-07T17:04:28 IST" name="startsUp" finished-at="2026-01-07T17:04:37 IST" duration-ms="9035" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startsUp -->
+        <test-method signature="pSearch(java.lang.String,java.lang.String)[pri:0, instance:Pages.EbaySearch@4e91d63f]" started-at="2026-01-07T17:04:39 IST" name="pSearch" data-provider="eSearch" finished-at="2026-01-07T17:04:42 IST" duration-ms="3260" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Books]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Java]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- pSearch -->
+        <test-method signature="pSearch(java.lang.String,java.lang.String)[pri:0, instance:Pages.EbaySearch@4e91d63f]" started-at="2026-01-07T17:04:42 IST" name="pSearch" data-provider="eSearch" finished-at="2026-01-07T17:04:49 IST" duration-ms="7185" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Music]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Kannada Songs]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- pSearch -->
+        <test-method signature="pSearch(java.lang.String,java.lang.String)[pri:0, instance:Pages.EbaySearch@4e91d63f]" started-at="2026-01-07T17:04:49 IST" name="pSearch" data-provider="eSearch" finished-at="2026-01-07T17:04:59 IST" duration-ms="10156" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Baby]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Baby Soap]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- pSearch -->
+        <test-method is-config="true" signature="closeUp()[pri:0, instance:Pages.EbaySearch@4e91d63f]" started-at="2026-01-07T17:04:59 IST" name="closeUp" finished-at="2026-01-07T17:04:59 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeUp -->
+      </class> <!-- Pages.EbaySearch -->
+    </test> <!-- Amazon -->
+  </suite> <!-- Suite -->
+</testng-results>
